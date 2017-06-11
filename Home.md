@@ -9,7 +9,7 @@ you can add the path by the following procedure.
 
     $ wget https://github.com/leorge/scritps/raw/master/addpath
     $ chmod +x addpath
-    $ addpath data
+    $ ./addpath data
 
 Links :
 [My google site](https://sites.google.com/site/qmisort/welcome) ,
