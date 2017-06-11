@@ -3,7 +3,7 @@ Clone this project as follows.
     $ cd ~/bin   # or another one
     $ git clone https://github.com/leorge/data.git
 
-Add the subdirectory "data" to a environment variable $PATH.
+Append the subdirectory "data" to a environment variable $PATH.
 If your shell is bash,
 you can add the path by the following procedure.
 
