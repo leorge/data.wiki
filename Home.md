@@ -1,4 +1,4 @@
-Download files as follows.
+Clone this project as follows.
 
     $ cd ~/bin
     $ git clone https://github.com/leorge/data.git
