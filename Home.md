@@ -10,3 +10,5 @@ You can update files by the following procedure.
 
     $ cd ~/bin/data
     $ git pull
+
+[Google site](https://sites.google.com/site/qmisort/welcome)
