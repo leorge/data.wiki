@@ -11,5 +11,5 @@ you can add the path by the following procedure.
     $ addpath data
 
 Links :
-[Google site](https://sites.google.com/site/qmisort/welcome) ,
+[My google site](https://sites.google.com/site/qmisort/welcome) ,
 [Scripts](https://github.com/leorge/scripts.git)
