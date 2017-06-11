@@ -5,9 +5,10 @@ Clone this project as follows.
 
 Add the subdirectory "data" to a environment variable $PATH.
 If your shell is bash,
-you can add a path by the following procedure.
+you can add the path by the following procedure.
 
     $ wget https://github.com/leorge/scritps/raw/master/addpath
     $ addpath data
 
+Links :
 [Google site](https://sites.google.com/site/qmisort/welcome)
