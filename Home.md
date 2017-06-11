@@ -8,6 +8,7 @@ If your shell is bash,
 you can add the path by the following procedure.
 
     $ wget https://github.com/leorge/scritps/raw/master/addpath
+    $ chmod +x addpath
     $ addpath data
 
 Links :
