@@ -1,14 +1,13 @@
-Please setup my [scripts](https://github.com/leorge/scripts/wiki) at first.
+Download files as follows.
 
-You may setup my scripts by the following procedure.
+    $ cd ~/bin
+    $ git clone https://github.com/leorge/data.git
 
-    $ cd ~/bin     # or another
-    $ wget https://github.com/leorge/data/raw/master/setup
-    $ bash setup   # Download files and add a path to $PATH
+Add the subdirectory "data" to a environment variable $PATH.
+If your shell is bash,
+you can add a path by the following procedure.
 
-You can update files by the following procedure.
-
-    $ cd ~/bin/data
-    $ git pull
+    $ wget https://github.com/leorge/scritps/raw/master/addpath
+    $ addpath data
 
 [Google site](https://sites.google.com/site/qmisort/welcome)
