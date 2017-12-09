@@ -1,4 +1,4 @@
-[You should setup my scripts at first](https://github.com/leorge/scripts/wiki).  
+You should setup my [scripts](https://github.com/leorge/scripts/wiki) at first.  
 Now, you can setup data generators by the following command.
 
     $ wget https://github.com/leorge/data/raw/master/setup
