@@ -5,4 +5,4 @@ Now, you can setup data generators by the following command.
     $ bash setup   # adding sub-directory data/ to the $PATH.
     $ logout
 
-cf. [Make a workdisk on Lunux](https://sites.google.com/site/qmisort/qmisort/evaluate/make-a-workdisk)
+[Make a workdisk on Lunux](https://sites.google.com/site/qmisort/qmisort/evaluate/make-a-workdisk)
