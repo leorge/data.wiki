@@ -1,6 +1,7 @@
-You can clone this project by the following command.
+[You should setup my scripts at first](https://github.com/leorge/scripts/wiki).  
+Now, you can setup data generators by the following command.
 
-    $ git clone https://github.com/leorge/data.git
+    $ wget https://github.com/leorge/data/raw/master/setup
+    $ bash setup   # adding sub-directory data/ to the $PATH.
 
-Links :
-[Make a workdisk on Lunux](https://sites.google.com/site/qmisort/qmisort/evaluate/make-a-workdisk)
+cf. [Make a workdisk on Lunux](https://sites.google.com/site/qmisort/qmisort/evaluate/make-a-workdisk)
